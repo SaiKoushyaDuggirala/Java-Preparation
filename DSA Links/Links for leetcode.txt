@@ -1,0 +1,52 @@
+(Link Info)
+{
+    1-10  : Arrays
+    11-20 : Strings
+}
+
+__________________________________________________________________________________________
+Arrays:
+
+1.https://leetcode.com/problems/third-maximum-number/?utm_source=chatgpt.com
+
+2.https://leetcode.com/problems/find-smallest-letter-greater-than-target/?utm_source=chatgpt.com
+
+3.https://leetcode.com/problems/reverse-string/?utm_source=chatgpt.com
+
+4.https://leetcode.com/problems/third-maximum-number/?utm_source=chatgpt.com
+
+5.https://leetcode.com/problems/move-zeroes/?utm_source=chatgpt.com
+
+6.https://leetcode.com/problems/find-all-duplicates-in-an-array/?utm_source=chatgpt.com
+
+7.https://leetcode.com/problems/missing-number/?utm_source=chatgpt.com
+
+8.https://leetcode.com/problems/single-number/?utm_source=chatgpt.com
+
+9.https://leetcode.com/problems/binary-search/?utm_source=chatgpt.com
+
+10.https://leetcode.com/problems/running-sum-of-1d-array/?utm_source=chatgpt.com
+
+------------------------------------------------------------------------------------------------------------
+
+Strings :
+
+11.https://leetcode.com/problems/reverse-string/?utm_source=chatgpt.com
+
+12.https://leetcode.com/problems/valid-palindrome/?utm_source=chatgpt.com
+
+13.https://leetcode.com/problems/reverse-vowels-of-a-string/?utm_source=chatgpt.com
+
+14.https://leetcode.com/problems/count-the-number-of-consistent-strings/?utm_source=chatgpt.com
+
+15.https://leetcode.com/problems/first-unique-character-in-a-string/?utm_source=chatgpt.com
+
+16.https://leetcode.com/problems/remove-duplicate-letters/?utm_source=chatgpt.com
+
+17.https://leetcode.com/problems/valid-anagram/?utm_source=chatgpt.com
+
+18.https://leetcode.com/problems/find-numbers-with-even-number-of-digits/?utm_source=chatgpt.com
+
+19.https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/?utm_source=chatgpt.com
+
+20.https://leetcode.com/problems/check-if-two-string-arrays-are-equivalent/?utm_source=chatgpt.com
